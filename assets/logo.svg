@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="dsGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563EB" />
+      <stop offset="100%" stop-color="#06B6D4" />
+    </linearGradient>
+  </defs>
+  <rect x="26" y="26" width="204" height="204" rx="44" fill="url(#dsGrad)" stroke="#0F172A" stroke-opacity="0.18" stroke-width="4" />
+  <path d="M58 164 C92 140, 118 186, 154 162 C176 147, 188 152, 200 160" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="10" stroke-linecap="round" />
+  <text x="128" y="142" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="88" font-weight="800" letter-spacing="-3" fill="#FFFFFF">DS</text>
+  <circle cx="192" cy="64" r="10" fill="#FFFFFF" fill-opacity="0.92" />
+</svg>

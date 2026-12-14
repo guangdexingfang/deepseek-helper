@@ -1,0 +1,27 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "deepseek-helper",
+  "displayName": "DeepSeek Helper",
+  "version": "1.0.0",
+  "description": "在 Antigravity 中一键调用 DeepSeek 模型（支持 none/low/high/max 四档思考、本地文件审查与可用模型查询）。",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "测试 DeepSeek 连接并列出当前可用模型",
+    "用 DeepSeek high 档帮我审查当前修改的代码并给出修复建议",
+    "用 DeepSeek max 档深度分析这段逻辑的边界漏洞"
+  ],
+  "author": {
+    "name": "Guangdexingfang",
+    "url": "https://github.com/guangdexingfang"
+  },
+  "homepage": "https://github.com/guangdexingfang/deepseek-helper",
+  "repository": "https://github.com/guangdexingfang/deepseek-helper",
+  "license": "MIT",
+  "keywords": [
+    "deepseek",
+    "reasoning",
+    "code-review",
+    "mcp",
+    "chinese"
+  ]
+}

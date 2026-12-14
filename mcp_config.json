@@ -1,0 +1,21 @@
+{
+  "mcpServers": {
+    "deepseek": {
+      "command": "node",
+      "args": [
+        "${PLUGIN_ROOT}/scripts/deepseek_mcp_server.mjs"
+      ],
+      "env": {
+        "DEEPSEEK_API_KEY": "${DEEPSEEK_API_KEY}"
+      },
+      "variables": [
+        {
+          "name": "DEEPSEEK_API_KEY",
+          "title": "DeepSeek API Key",
+          "description": "DeepSeek 开放平台 API 密钥（以 sk- 开头），用于直连 api.deepseek.com。",
+          "link": "https://platform.deepseek.com/api_keys"
+        }
+      ]
+    }
+  }
+}
